@@ -38,13 +38,6 @@ generate_square_trajectory.m      # Waypoint generation
 plot_robot_frame.m                # 3D visualization with RGB coordinate frames
 ```
 
-## Usage
-
-```matlab
-% Run in MATLAB (R2020a or later, no toolboxes required)
-run('ur5e_kinematics.m')
-```
-
 ## References
 
 1. Williams, R.L. II, "Universal Robot URe-Series Kinematics & Dynamics," Ohio University, 2024
